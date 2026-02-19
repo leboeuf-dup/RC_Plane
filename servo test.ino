@@ -12,7 +12,7 @@ int pos_3 = 90;
 
 void setup() {
   // Attach pins
-  servo_1.attach(9);
+  servo_1.attach(9); 
   servo_2.attach(10);
   servo_3.attach(11);
 }
